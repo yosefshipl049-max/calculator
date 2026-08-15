@@ -1,0 +1,80 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="let userName =  window.prompt('Enter your name');
+    console.log(userName);
+    ">click now</button>
+
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./icons/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./media.css">
+    <title>Calculator</title>
+</head>
+
+<body>
+
+    <div class="calculator">
+
+       <input type="text" id="input" onkeydown="return allowCalculatorKeys(event)">
+
+        <div class="buttons">
+
+            <!-- الصف الأول -->
+            <button onclick="clearInput()">AC</button>
+            <button onclick="deleteNumber()">
+                <i class="fa-solid fa-delete-left"></i>
+            </button>
+            <button onclick="writeNumber('%')">%</button>
+            <button onclick="writeNumber('/')">÷</button>
+
+            <!-- الصف الثاني -->
+            <button onclick="writeNumber('7')">7</button>
+            <button onclick="writeNumber('8')">8</button>
+            <button onclick="writeNumber('9')">9</button>
+            <button onclick="writeNumber('*')">×</button>
+
+            <!-- الصف الثالث -->
+            <button onclick="writeNumber('4')">4</button>
+            <button onclick="writeNumber('5')">5</button>
+            <button onclick="writeNumber('6')">6</button>
+            <button onclick="writeNumber('-')">−</button>
+
+            <!-- الصف الرابع -->
+            <button onclick="writeNumber('1')">1</button>
+            <button onclick="writeNumber('2')">2</button>
+            <button onclick="writeNumber('3')">3</button>
+            <button onclick="writeNumber('+')">+</button>
+
+            <!-- الصف الخامس -->
+            <button onclick="writeNumber('0')" class="zero">0</button>
+            <button onclick="writeNumber('.')">.</button>
+            <button onclick="calculate()" class="equal">=</button>
+
+        </div>
+
+    </div>
+
+    <script src="./main.js"></script>
+
+</body>
+
+</html>
